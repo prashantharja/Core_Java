@@ -8,7 +8,7 @@ public class DaemonThreads {
 			while (true) {
 				System.out.println("DaemonThread is running...");
 				try {
-					Thread.sleep(4000);
+					Thread.sleep(500);
 					System.out.println("DaemonThread is still running wont get printed "
 							+ "if main thread finishes before this sleep ends...");
 				} catch (InterruptedException e) {
@@ -22,7 +22,7 @@ public class DaemonThreads {
 			while (!Thread.currentThread().isInterrupted()) {
 				try {
 					System.out.println("Worker thread is doing some work...");
-					Thread.sleep(2000);
+					Thread.sleep(1000);
 				} catch (InterruptedException e) {
 					System.out.println("Worker thread was interrupted and is stopping...");
 					Thread.currentThread().interrupt(); // Preserve the interrupt status
@@ -40,7 +40,6 @@ public class DaemonThreads {
 		Thread.sleep(1000); // 3. MAIN THREAD SLEEPS (Main thread simulates doing some work for 1 seconds)
 		worker.interrupt();
 
-		Thread.sleep(500); // 4. MAIN THREAD SLEEPS (Main thread simulates doing some work for .5seconds)
 		System.out.println("Main thread is doing some work and will finish now");
 
 	}

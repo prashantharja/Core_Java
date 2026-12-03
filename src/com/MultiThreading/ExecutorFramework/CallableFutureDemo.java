@@ -25,7 +25,7 @@ public class CallableFutureDemo {
 		// We immediately get a Future (the receipt) back!
 		Future<Integer> futureResult = executor.submit(expensiveDatabaseQuery);
 
-		System.out.println("Main: I have the Future receipt. I can do other work now!" + futureResult);
+		System.out.println("Main: I have the Future receipt. I can do other work now! " + futureResult);
 
 		// Simulating the Main thread doing UI updates or other fast tasks
 		System.out.println("Main: Doing other things... loading images, rendering UI...");
