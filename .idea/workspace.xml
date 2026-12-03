@@ -6,8 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="4bbe53ff-fa83-4b31-b2ce-8df57e38251d" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/MultiThreading/DaemonThreads.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/MultiThreading/DaemonThreads.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/MultiThreading/ExecutorFramework/CallableFutureDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/MultiThreading/ExecutorFramework/CallableFutureDemo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/classes/production/Core_Java/com/MultiThreading/ExecutorFramework/CallableFutureDemo.class" beforeDir="false" afterPath="$PROJECT_DIR$/classes/production/Core_Java/com/MultiThreading/ExecutorFramework/CallableFutureDemo.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/MultiThreading/Practice/SimpleThreadInstantiation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/MultiThreading/Practice/SimpleThreadInstantiation.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,6 +43,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.AtomicCAS.executor": "Run",
     "Application.CallableFutureDemo.executor": "Run",
     "Application.DaemonThreads.executor": "Run",
     "Application.Employee.executor": "Run",
@@ -54,6 +55,7 @@
     "Application.ShapeDemo.executor": "Run",
     "Application.SimpleThreadInstantiation.executor": "Run",
     "Application.SinglePoolDemo.executor": "Run",
+    "Application.Volatile.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
@@ -66,13 +68,13 @@
     "project.structure.side.proportion": "0.2"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.CallableFutureDemo">
-    <configuration name="CallableFutureDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.MultiThreading.ExecutorFramework.CallableFutureDemo" />
+  <component name="RunManager" selected="Application.SimpleThreadInstantiation">
+    <configuration name="AtomicCAS" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.MultiThreading.ThreadSafety.AtomicCAS" />
       <module name="Core_Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.MultiThreading.ExecutorFramework.*" />
+          <option name="PATTERN" value="com.MultiThreading.ThreadSafety.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -80,12 +82,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="DaemonThreads" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.MultiThreading.DaemonThreads" />
+    <configuration name="CallableFutureDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.MultiThreading.ExecutorFramework.CallableFutureDemo" />
       <module name="Core_Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.MultiThreading.*" />
+          <option name="PATTERN" value="com.MultiThreading.ExecutorFramework.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -119,12 +121,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="SinglePoolDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.MultiThreading.ExecutorFramework.SinglePoolDemo" />
+    <configuration name="Volatile" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.MultiThreading.ThreadSafety.Volatile" />
       <module name="Core_Java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.MultiThreading.ExecutorFramework.*" />
+          <option name="PATTERN" value="com.MultiThreading.ThreadSafety.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -133,19 +135,19 @@
       </method>
     </configuration>
     <list>
+      <item itemvalue="Application.AtomicCAS" />
+      <item itemvalue="Application.Volatile" />
       <item itemvalue="Application.CallableFutureDemo" />
-      <item itemvalue="Application.DaemonThreads" />
       <item itemvalue="Application.FixedPoolDemo" />
       <item itemvalue="Application.SimpleThreadInstantiation" />
-      <item itemvalue="Application.SinglePoolDemo" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.SimpleThreadInstantiation" />
+        <item itemvalue="Application.Volatile" />
+        <item itemvalue="Application.AtomicCAS" />
         <item itemvalue="Application.CallableFutureDemo" />
         <item itemvalue="Application.FixedPoolDemo" />
-        <item itemvalue="Application.SinglePoolDemo" />
-        <item itemvalue="Application.DaemonThreads" />
-        <item itemvalue="Application.SimpleThreadInstantiation" />
       </list>
     </recent_temporary>
   </component>

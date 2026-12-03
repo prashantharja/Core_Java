@@ -19,5 +19,12 @@ public class SimpleThreadInstantiation {
             System.out.println("Thread 3 is running");
         });
         thread3.start();
+
+        Runnable r= () -> {
+            System.out.println("Thread 4 is running");
+        };
+
+        Thread thread4 = new Thread(r);
+        thread4.start();
     }
 }
