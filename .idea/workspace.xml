@@ -5,8 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4bbe53ff-fa83-4b31-b2ce-8df57e38251d" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/com/JavaReleases/Java8/Lambdas/FunctionImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/classes/production/Core_Java/com/JavaReleases/Java8/Lambdas/FunctionImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/classes/production/Core_Java/com/JavaReleases/Java8/Lambdas/FunctionImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/JavaReleases/Java8/Lambdas/FunctionImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/JavaReleases/Java8/Lambdas/FunctionImpl.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
